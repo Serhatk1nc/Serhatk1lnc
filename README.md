@@ -20,5 +20,5 @@ Projeyi kendi bilgisayarınızda çalıştırmak için:
 
 1. **Repoyu klonlayın:**
    ```bash
-   git clone [https://github.com/serhatk1lnc/yolov8-object-detection-gui.git](https://github.com/KULLANICI_ADIN/yolov8-object-detection-gui.git)
+   git clone [https://github.com/serhatk1lnc/yolov8-object-detection-gui.git](https://github.com/serhatk1lnc/yolov8-object-detection-gui.git)
    cd yolov8-object-detection-gui
